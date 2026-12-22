@@ -1,0 +1,21 @@
+{
+  "name": "UCI Phishing Websites",
+  "source": "UCI Machine Learning Repository",
+  "source_page": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+  "archive_url": "https://archive.ics.uci.edu/static/public/327/phishing+websites.zip",
+  "download_script": "../fetch_dataset.py",
+  "dataset_donated": "2015-03-25",
+  "download_date": "2026-12-22",
+  "collection_period": "Not specified on the UCI dataset page; the sources include PhishTank, MillerSmiles, and Google search operators",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "doi": "10.24432/C51W2X",
+  "citation": "Mohammad, R. & McCluskey, L. (2012). Phishing Websites [Dataset]. UCI Machine Learning Repository.",
+  "label_definition": "-1 = phishing, 1 = legitimate",
+  "limitations": [
+    "This archive contains derived website features, not raw submitted URLs.",
+    "No URL strings are available for duplicate-URL detection.",
+    "The source provides binary labels only.",
+    "The source data must not be presented as a verified three-class dataset."
+  ],
+  "planned_three_class_policy": "Create Suspicious only through a separately evaluated and documented model-confidence or threshold policy after binary training."
+}
