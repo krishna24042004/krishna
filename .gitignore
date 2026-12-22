@@ -14,6 +14,8 @@ backend/ml/datasets/processed_url/
 backend/ml/saved_models/*.joblib
 backend/ml/saved_models/model_metadata.json
 backend/ml/saved_models/url_model_metadata.json
+!backend/ml/saved_models/phishguard_url_calibrated.joblib
+!backend/ml/saved_models/url_model_metadata.json
 backend/ml/saved_models/url_model_comparison.csv
 frontend/.env
 frontend/node_modules/

@@ -215,6 +215,16 @@ The Reports page lists saved URL and QR scans and generates a downloadable PDF f
 
 Settings support updating the account display name, dark/light theme, desktop scan-completion alerts, and a local reduce-motion preference. Theme, name, and alert preferences are saved to the account through the authenticated profile endpoint. Desktop alerts require browser permission; reduce-motion is stored in this browser.
 
+## Deploy a shareable demo on Render
+
+The root `render.yaml` Blueprint defines a static frontend, Flask API, and PostgreSQL database. To deploy it:
+
+1. In Render, choose **New → Blueprint** and connect this repository.
+2. Select the `krishna24042004-phishguard-phase-1` branch and review the three free services before deploying.
+3. Share the deployed static site's `onrender.com` URL with friends.
+
+The Blueprint generates separate API secret keys and configures the frontend/API URLs. Render's free web service sleeps after inactivity and can take about a minute to wake. The free PostgreSQL database expires after 30 days; upgrade or export it before then to avoid losing account and scan data. This free configuration is for a demo, not production use.
+
 ## Project structure
 
 ```text

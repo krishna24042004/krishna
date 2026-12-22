@@ -1,0 +1,128 @@
+{
+  "selected_model": "logistic_regression",
+  "dataset_source": "UCI PhiUSIIL Phishing URL (Website)",
+  "dataset_source_url": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset",
+  "dataset_rows": 234655,
+  "split_strategy": "Domain-grouped holdout: train, probability calibration, threshold tuning, and test groups are disjoint.",
+  "split_rows": {
+    "train": 113098,
+    "calibration": 30921,
+    "threshold_tuning": 37592,
+    "test": 53044
+  },
+  "cross_validation": "3-fold stratified group CV by approximate registrable domain",
+  "selection_metric": "training cross-validation macro F1",
+  "threshold_metric": "Validation F2 score, favoring phishing recall",
+  "phishing_threshold": 0.48,
+  "suspicious_threshold": 0.29,
+  "suspicious_policy": "Suspicious is an intermediate advisory band, not a separately labelled ground-truth class.",
+  "feature_columns": [
+    "url_length",
+    "hostname_length",
+    "dot_count",
+    "subdomain_count",
+    "hyphen_count",
+    "underscore_count",
+    "special_character_count",
+    "suspicious_keyword_count",
+    "hostname_suspicious_keyword_count",
+    "path_suspicious_keyword_count",
+    "https_enabled",
+    "ip_address_in_hostname",
+    "private_ip_hostname",
+    "url_shortener",
+    "at_symbol_present",
+    "double_slash_in_path",
+    "port_present",
+    "query_parameter_count",
+    "percent_encoding_count",
+    "encoded_character_ratio",
+    "path_length",
+    "hostname_digit_count",
+    "url_digit_count",
+    "hostname_digit_ratio",
+    "path_depth",
+    "fragment_length",
+    "has_punycode",
+    "hostname_entropy",
+    "max_subdomain_length",
+    "host_label_count",
+    "tld_length",
+    "keyword_login",
+    "keyword_signin",
+    "keyword_verify",
+    "keyword_secure",
+    "keyword_account",
+    "keyword_update",
+    "keyword_bank",
+    "keyword_wallet",
+    "keyword_payment",
+    "keyword_invoice",
+    "keyword_password"
+  ],
+  "model_results": [
+    {
+      "model": "decision_tree",
+      "cross_validation_f1_macro": 0.9884920412891586,
+      "best_parameters": {
+        "class_weight": null,
+        "max_depth": 12,
+        "min_samples_leaf": 2
+      },
+      "selected_for_runtime": false
+    },
+    {
+      "model": "random_forest",
+      "cross_validation_f1_macro": 0.9895771775493968,
+      "best_parameters": {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "n_estimators": 150
+      },
+      "selected_for_runtime": false
+    },
+    {
+      "model": "logistic_regression",
+      "cross_validation_f1_macro": 0.9906002016546526,
+      "best_parameters": {
+        "model__C": 10.0,
+        "model__class_weight": "balanced"
+      },
+      "selected_for_runtime": true
+    }
+  ],
+  "selected_test_metrics_at_phishing_threshold": {
+    "accuracy": 0.9937787497172159,
+    "precision_phishing": 0.9989513748640672,
+    "recall_phishing": 0.9883569013218567,
+    "f1_phishing": 0.9936258981688944,
+    "f1_macro": 0.9937751701611097,
+    "roc_auc": 0.9969804050374955,
+    "brier_score": 0.006032254654445512,
+    "false_positive_rate": 0.000999259807549963,
+    "false_negative_rate": 0.011643098678143253,
+    "confusion_matrix": {
+      "labels": [
+        "phishing",
+        "safe"
+      ],
+      "matrix": [
+        [
+          25721,
+          303
+        ],
+        [
+          27,
+          26993
+        ]
+      ]
+    }
+  },
+  "network_requests_during_inference_or_training": false,
+  "known_limitations": [
+    "URL-only lexical features cannot inspect webpage content, hosting reputation, DNS, or redirects.",
+    "Dataset performance does not guarantee detection of new or targeted phishing campaigns.",
+    "A safe classification is not a guarantee that a site is safe."
+  ]
+}
