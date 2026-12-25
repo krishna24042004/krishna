@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T10:50:02.3656616Z",
+  "title": "Design System: PHISHGUARD AI",
+  "extensions": {
+    "colorMeta": {
+      "core-bg": {
+        "role": "neutral",
+        "displayName": "Graphite Black",
+        "canonical": "#07090e",
+        "tonalRamp": ["hsl(223 18% 15%)", "hsl(223 28% 25%)", "hsl(223 31% 35%)", "hsl(223 33% 45%)", "hsl(223 33% 55%)", "hsl(223 31% 65%)", "hsl(223 25% 75%)", "hsl(223 8% 95%)"]
+      },
+      "core-panel": {
+        "role": "neutral",
+        "displayName": "Charcoal Panel",
+        "canonical": "#11161f",
+        "tonalRamp": ["hsl(219 16% 15%)", "hsl(219 25% 25%)", "hsl(219 28% 35%)", "hsl(219 29% 45%)", "hsl(219 29% 55%)", "hsl(219 28% 65%)", "hsl(219 22% 75%)", "hsl(219 7% 95%)"]
+      },
+      "core-teal": {
+        "role": "primary",
+        "displayName": "Signal Teal",
+        "canonical": "#49ddc8",
+        "tonalRamp": ["hsl(171 38% 15%)", "hsl(171 59% 25%)", "hsl(171 66% 35%)", "hsl(171 69% 45%)", "hsl(171 69% 55%)", "hsl(171 66% 65%)", "hsl(171 52% 75%)", "hsl(171 17% 95%)"]
+      },
+      "core-cyan": {
+        "role": "secondary",
+        "displayName": "Cool Cyan",
+        "canonical": "#65e8f4",
+        "tonalRamp": ["hsl(185 48% 15%)", "hsl(185 74% 25%)", "hsl(185 83% 35%)", "hsl(185 87% 45%)", "hsl(185 87% 55%)", "hsl(185 83% 65%)", "hsl(185 65% 75%)", "hsl(185 22% 95%)"]
+      },
+      "core-violet": {
+        "role": "secondary",
+        "displayName": "Signal Violet",
+        "canonical": "#9b5cff",
+        "tonalRamp": ["hsl(263 55% 15%)", "hsl(263 85% 25%)", "hsl(263 95% 35%)", "hsl(263 100% 45%)", "hsl(263 100% 55%)", "hsl(263 95% 65%)", "hsl(263 75% 75%)", "hsl(263 25% 95%)"]
+      },
+      "core-pink": {
+        "role": "secondary",
+        "displayName": "Magenta",
+        "canonical": "#e94fca",
+        "tonalRamp": ["hsl(312 43% 15%)", "hsl(312 66% 25%)", "hsl(312 74% 35%)", "hsl(312 78% 45%)", "hsl(312 78% 55%)", "hsl(312 74% 65%)", "hsl(312 58% 75%)", "hsl(312 20% 95%)"]
+      },
+      "core-green": {
+        "role": "tertiary",
+        "displayName": "Signal Green",
+        "canonical": "#27c87a",
+        "tonalRamp": ["hsl(151 37% 15%)", "hsl(151 57% 25%)", "hsl(151 64% 35%)", "hsl(151 67% 45%)", "hsl(151 67% 55%)", "hsl(151 64% 65%)", "hsl(151 50% 75%)", "hsl(151 17% 95%)"]
+      },
+      "core-amber": {
+        "role": "tertiary",
+        "displayName": "Review Amber",
+        "canonical": "#ffb13b",
+        "tonalRamp": ["hsl(36 55% 15%)", "hsl(36 85% 25%)", "hsl(36 95% 35%)", "hsl(36 100% 45%)", "hsl(36 100% 55%)", "hsl(36 95% 65%)", "hsl(36 75% 75%)", "hsl(36 25% 95%)"]
+      },
+      "core-red": {
+        "role": "tertiary",
+        "displayName": "Threat Red",
+        "canonical": "#ff4658",
+        "tonalRamp": ["hsl(354 55% 15%)", "hsl(354 85% 25%)", "hsl(354 95% 35%)", "hsl(354 100% 45%)", "hsl(354 100% 55%)", "hsl(354 95% 65%)", "hsl(354 75% 75%)", "hsl(354 25% 95%)"]
+      },
+      "core-yellow": {
+        "role": "primary",
+        "displayName": "Signal Lime",
+        "canonical": "#f0ed4b",
+        "tonalRamp": ["hsl(59 47% 15%)", "hsl(59 72% 25%)", "hsl(59 81% 35%)", "hsl(59 85% 45%)", "hsl(59 85% 55%)", "hsl(59 81% 65%)", "hsl(59 64% 75%)", "hsl(59 21% 95%)"]
+      },
+      "core-text": {
+        "role": "neutral",
+        "displayName": "Soft White",
+        "canonical": "#f4f5f2",
+        "tonalRamp": ["hsl(80 7% 15%)", "hsl(80 11% 25%)", "hsl(80 12% 35%)", "hsl(80 13% 45%)", "hsl(80 13% 55%)", "hsl(80 12% 65%)", "hsl(80 10% 75%)", "hsl(80 3% 95%)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Landing headline; assertive scale with restrained tracking."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page and section headings in operational views."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Supporting copy and scan explanations."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Compact dashboard metadata and chart context."
+      }
+    },
+    "shadows": [
+      {
+        "name": "primary-action",
+        "value": "0 12px 28px rgba(240,237,75,.2)",
+        "purpose": "Subtle lift for the primary action."
+      },
+      {
+        "name": "brand-mark",
+        "value": "0 8px 26px rgba(73,221,200,.22)",
+        "purpose": "Soft teal depth under the brand symbol."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-hover",
+        "value": "transform: translateY(-1px); transition: .2s ease",
+        "purpose": "A small, quick response to pointer hover."
+      },
+      {
+        "name": "hero-shield",
+        "value": "6s ease-in-out, 5px vertical travel",
+        "purpose": "One slow, low-amplitude ambient movement on the shield."
+      },
+      {
+        "name": "page-entry",
+        "value": "0.55s opacity and 18px vertical entrance",
+        "purpose": "Bring the landing message into view once."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet-wide",
+        "value": "1000px"
+      },
+      {
+        "name": "tablet",
+        "value": "760px"
+      },
+      {
+        "name": "mobile",
+        "value": "620px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "A high-contrast lime action for the main next step.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">Scan a website</button>",
+      "css": ".ds-button-primary { min-height: 46px; padding: 0 17px; border: 0; border-radius: 9px; color: #15160a; background: linear-gradient(112deg, #f3ef4c, #f0ed4b); font: 850 12px/1.2 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease; box-shadow: 0 12px 28px rgba(240,237,75,.2); } .ds-button-primary:hover { transform: translateY(-1px); } .ds-button-primary:focus-visible { outline: 2px solid #49ddc8; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "A quiet alternative action that keeps emphasis on the primary.",
+      "html": "<button class=\"ds-button-ghost\" type=\"button\">Explore analysis</button>",
+      "css": ".ds-button-ghost { min-height: 36px; padding: 0 14px; border: 1px solid rgba(150,162,176,.25); border-radius: 9px; color: #e7ebee; background: rgba(17,22,31,.82); font: 700 12px/1.2 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; cursor: pointer; transition: background .2s ease, transform .2s ease; } .ds-button-ghost:hover { background: #1a2028; transform: translateY(-1px); } .ds-button-ghost:focus-visible { outline: 2px solid #49ddc8; outline-offset: 3px; }"
+    },
+    {
+      "name": "URL Input",
+      "kind": "input",
+      "refersTo": "url-input",
+      "description": "A compact dark field for URL text, with an explicit keyboard focus state.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-url\">URL to analyse</label><input class=\"ds-url-input\" id=\"ds-url\" type=\"url\" placeholder=\"https://example.com/account\">",
+      "css": ".ds-field-label { display: block; margin-bottom: 7px; color: #a7b0be; font: 700 10px/1.4 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; } .ds-url-input { width: 100%; height: 44px; padding: 0 12px; border: 1px solid rgba(150,162,176,.22); border-radius: 9px; color: #f4f5f2; background: #0e1218; font: 400 12px/1.4 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; } .ds-url-input:focus-visible { border-color: rgba(73,221,200,.8); outline: 2px solid rgba(73,221,200,.3); outline-offset: 2px; }"
+    },
+    {
+      "name": "Dashboard Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "A low-elevation container for real account metrics and charts.",
+      "html": "<section class=\"ds-panel\"><span class=\"ds-panel-label\">LAST 7 DAYS</span><h2>Scan activity</h2><p>Saved scan data</p></section>",
+      "css": ".ds-panel { padding: 18px; border: 1px solid rgba(150,162,176,.18); border-radius: 11px; color: #f4f5f2; background: #11161f; } .ds-panel-label { color: #a7b0be; font: 850 8px/1.4 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; letter-spacing: .12em; } .ds-panel h2 { margin: 6px 0; color: inherit; font: 650 14px/1.35 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; } .ds-panel p { margin: 0; color: #b0b9bc; font: 400 10px/1.55 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; }"
+    },
+    {
+      "name": "Risk Chip",
+      "kind": "chip",
+      "refersTo": "risk-state",
+      "description": "A compact, labeled classification state that does not rely on color alone.",
+      "html": "<span class=\"ds-risk-chip ds-risk-chip--review\">Suspicious</span>",
+      "css": ".ds-risk-chip { display: inline-flex; align-items: center; width: fit-content; padding: 4px 8px; border-radius: 999px; font: 800 10px/1.3 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; text-transform: capitalize; } .ds-risk-chip--safe { color: #27c87a; background: rgba(39,200,122,.14); } .ds-risk-chip--review { color: #ffb13b; background: rgba(255,177,59,.14); } .ds-risk-chip--phishing { color: #ff4658; background: rgba(255,70,88,.14); }"
+    },
+    {
+      "name": "Analysis Verdict",
+      "kind": "custom",
+      "refersTo": "scan-verdict",
+      "description": "A score-led scan result with semantic color reserved for the advisory state.",
+      "html": "<section class=\"ds-verdict\"><div><span class=\"ds-verdict-label\">URL-ONLY MODEL ADVISORY</span><h2>Suspicious URL pattern</h2><p>Verify the domain before interacting.</p></div><strong class=\"ds-verdict-score\">47<span>/100</span></strong></section>",
+      "css": ".ds-verdict { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px; border: 1px solid rgba(255,177,59,.3); border-radius: 13px; color: #f4f5f2; background: linear-gradient(112deg, rgba(117,78,27,.24), #171b20 58%, #101418); } .ds-verdict-label { color: #ffb13b; font: 850 8px/1.4 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; letter-spacing: .12em; } .ds-verdict h2 { margin: 10px 0 6px; font: 650 22px/1.25 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; } .ds-verdict p { margin: 0; color: #b0b9bc; font: 400 11px/1.6 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; } .ds-verdict-score { flex: 0 0 auto; color: #ffb13b; font: 700 30px/1 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif; } .ds-verdict-score span { margin-left: 3px; color: #b0b9bc; font-size: 10px; font-weight: 400; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Midnight Threat Spectrum",
+    "overview": "The interface follows the references' near-black graphite dashboards and vivid, role-based accents. Teal and cyan carry PHISHGUARD's analysis signal; a sharp lime-yellow primary action echoes the landing reference; violet and magenta differentiate analytics; and green, amber, and red communicate scan outcomes. Bright color is reserved for actions, data, and status on quiet charcoal surfaces.\n\nTypography pairs a generous, tightly tracked landing headline with compact, readable dashboard labels and evidence. Motion is brief and purposeful: it brings attention to a new scan state without making the interface feel like an emergency or implying certainty.",
+    "keyCharacteristics": [
+      "Teal-led identity against near-black graphite surfaces.",
+      "Lime-yellow action; violet and magenta analytics.",
+      "Data-dense views with clear labels and visible evidence.",
+      "Green, amber, and red preserve semantic risk meaning."
+    ],
+    "rules": [
+      {
+        "name": "The Role-Locked Spectrum Rule",
+        "body": "Teal identifies analysis, lime-yellow marks the primary action, violet/magenta distinguish data, and green/amber/red retain their safe, suspicious, and phishing meanings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Evidence-First Rule",
+        "body": "A scan result earns emphasis through its classification and evidence, not through glow, motion, or a dramatic shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the lime action against the graphite base; reserve green, amber, and red for classifications.",
+      "Do use teal for analysis and violet/magenta to distinguish analytical series without coloring every surface.",
+      "Do keep model evidence, recommendations, and labels readable at mobile widths.",
+      "Do preserve visible keyboard focus and respect reduced-motion preferences."
+    ],
+    "donts": [
+      "Don't use decorative grid overlays, excessive glow, or motion that implies certainty.",
+      "Don't make safe, suspicious, and phishing states depend on color alone.",
+      "Don't use elevated card shadows as a substitute for clear layout and hierarchy."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "PhiUSIIL Phishing URL (Website)",
+  "source": "UCI Machine Learning Repository",
+  "source_page": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset",
+  "archive_url": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+  "donated": "2024-03-03",
+  "download_date": "2026-12-22",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "citation": "Prasad, A. & Chandra, S. (2024). PhiUSIIL Phishing URL (Website) [Dataset]. UCI Machine Learning Repository.",
+  "doi": "10.1016/j.cose.2023.103545",
+  "source_label_mapping": {
+    "0": "phishing",
+    "1": "legitimate"
+  },
+  "source_class_counts": {
+    "legitimate": 134850,
+    "phishing": 100945
+  },
+  "fields_used": [
+    "URL",
+    "label"
+  ],
+  "fields_excluded": "All webpage-derived, title, reputation, and precomputed feature fields.",
+  "url_collection_period": "Dataset description states that most analysed URLs were recent during dataset construction; exact observation period is not specified.",
+  "inference_network_access": false,
+  "limitations": [
+    "Dataset distribution and age may not represent current phishing campaigns.",
+    "URL-only lexical features cannot inspect webpage content, hosting reputation, DNS, or redirects.",
+    "Labels are binary; Suspicious is a model-score review band, not a separately labelled class."
+  ]
+}
